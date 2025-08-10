@@ -69,7 +69,7 @@ export default function About() {
         >
           <h1 className="text-4xl md:text-6xl font-bold">About Me</h1>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            I'm a passionate frontend developer with over 4 years of experience creating digital experiences that users love.
+            I&apos;m a passionate frontend developer with over 4 years of experience creating digital experiences that users love.
           </p>
         </motion.section>
 
@@ -85,13 +85,13 @@ export default function About() {
             <h2 className="text-3xl font-bold">Get to Know Me</h2>
             <div className="space-y-4 text-muted-foreground">
               <p>
-                Hello! I'm John, a frontend developer based in San Francisco. I discovered my passion for web development during college and have been creating digital experiences ever since.
+                Hello! I&apos;m John, a frontend developer based in San Francisco. I discovered my passion for web development during college and have been creating digital experiences ever since.
               </p>
               <p>
-                I specialize in building modern, responsive web applications using React, Next.js, and TypeScript. I'm particularly interested in creating smooth animations, optimizing performance, and ensuring accessibility.
+                I specialize in building modern, responsive web applications using React, Next.js, and TypeScript. I&apos;m particularly interested in creating smooth animations, optimizing performance, and ensuring accessibility.
               </p>
               <p>
-                When I'm not coding, you can find me exploring new coffee shops, hiking in the Bay Area, or experimenting with new web technologies and design trends.
+                When I&apos;m not coding, you can find me exploring new coffee shops, hiking in the Bay Area, or experimenting with new web technologies and design trends.
               </p>
             </div>
             

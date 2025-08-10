@@ -216,7 +216,7 @@ export default function Portfolio() {
         >
           <h2 className="text-3xl md:text-4xl font-bold">Interested in Working Together?</h2>
           <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            I'm always open to discussing new opportunities and exciting projects.
+            I&apos;m always open to discussing new opportunities and exciting projects.
           </p>
           <Button asChild size="lg">
             <a href="/contact">Get In Touch</a>

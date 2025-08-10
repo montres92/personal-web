@@ -96,7 +96,7 @@ export default function Contact() {
         >
           <h1 className="text-4xl md:text-6xl font-bold">Get In Touch</h1>
           <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Have a project in mind or just want to chat? I'd love to hear from you. Let's create something amazing together.
+            Have a project in mind or just want to chat? I&apos;d love to hear from you. Let&apos;s create something amazing together.
           </p>
         </motion.section>
 
@@ -111,7 +111,7 @@ export default function Contact() {
             <div className="space-y-4">
               <h2 className="text-3xl font-bold">Send me a message</h2>
               <p className="text-muted-foreground">
-                Fill out the form below and I'll get back to you as soon as possible.
+                Fill out the form below and I&apos;ll get back to you as soon as possible.
               </p>
             </div>
 
@@ -207,7 +207,7 @@ export default function Contact() {
             className="space-y-8"
           >
             <div className="space-y-4">
-              <h2 className="text-3xl font-bold">Let's connect</h2>
+              <h2 className="text-3xl font-bold">Let&apos;s connect</h2>
               <p className="text-muted-foreground">
                 Prefer to reach out directly? Here are the best ways to get in touch with me.
               </p>
@@ -285,8 +285,8 @@ export default function Contact() {
                 </span>
               </div>
               <p className="text-sm text-muted-foreground">
-                I'm currently accepting new freelance projects and full-time opportunities. 
-                Let's discuss how we can work together!
+                I&apos;m currently accepting new freelance projects and full-time opportunities.
+                Let&apos;s discuss how we can work together!
               </p>
             </motion.div>
           </motion.div>
